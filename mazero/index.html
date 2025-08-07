@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <meta name="theme-color" content="#111522">
+  <title>Mazero — Онлайн казино (демо)</title>
+  <meta name="description" content="Mazero — стильное онлайн‑казино с демо‑режимом. Играйте ответственно. 18+">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">
+        <span class="brand-mark" aria-hidden="true">
+          <!-- Inline SVG logo -->
+          <svg width="28" height="28" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#8A5CF6"/>
+                <stop offset="100%" stop-color="#35D2E1"/>
+              </linearGradient>
+            </defs>
+            <rect x="3" y="3" width="42" height="42" rx="10" fill="#121527" stroke="url(#g)" stroke-width="2"/>
+            <path d="M14 32 L14 16 L20 16 L24 22 L28 16 L34 16 L34 32 L29 32 L29 23 L24 29 L19 23 L19 32 Z" fill="url(#g)"/>
+          </svg>
+        </span>
+        <span class="brand-text">Mazero</span>
+      </a>
+      <nav class="nav">
+        <a href="#games">Игры</a>
+        <a href="#promos">Акции</a>
+        <a href="#tournaments">Турниры</a>
+        <a href="#vip">VIP</a>
+        <a href="#support">Поддержка</a>
+      </nav>
+      <div class="header-actions">
+        <button class="btn btn-ghost" id="open-login">Войти</button>
+        <a class="btn btn-primary" href="#demo-slot">Играть</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Добро пожаловать в <span class="gradient">Mazero</span></h1>
+          <p class="subtitle">Современное онлайн‑казино с вдохновляющим дизайном и демо‑режимом. Наслаждайтесь играми, играйте ответственно. 18+</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary btn-lg" href="#demo-slot">Запустить демо‑слот</a>
+            <button class="btn btn-ghost btn-lg" id="open-register">Регистрация</button>
+          </div>
+          <ul class="badges">
+            <li>Демо без депозита</li>
+            <li>Быстрые турниры</li>
+            <li>24/7 поддержка</li>
+          </ul>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orb orb-1"></div>
+          <div class="orb orb-2"></div>
+          <div class="orb orb-3"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="games" class="section">
+      <div class="container">
+        <h2 class="section-title">Популярные игры</h2>
+        <div class="cards-grid">
+          <article class="game-card">
+            <div class="game-thumb shimmer"></div>
+            <h3>Мazero Slots</h3>
+            <p>Классические 3 барабана, мгновенные спины. Демо‑режим.</p>
+            <a href="#demo-slot" class="btn btn-secondary">Играть демо</a>
+          </article>
+          <article class="game-card">
+            <div class="game-thumb shimmer"></div>
+            <h3>Blackjack Pro</h3>
+            <p>Стратегия и удача — попробуйте победить дилера.</p>
+            <button class="btn btn-secondary" disabled>Скоро</button>
+          </article>
+          <article class="game-card">
+            <div class="game-thumb shimmer"></div>
+            <h3>Roulette X</h3>
+            <p>Европейская рулетка с плавной анимацией.</p>
+            <button class="btn btn-secondary" disabled>Скоро</button>
+          </article>
+          <article class="game-card">
+            <div class="game-thumb shimmer"></div>
+            <h3>Crash Rider</h3>
+            <p>Риск и расчет — заберите выигрыш вовремя.</p>
+            <button class="btn btn-secondary" disabled>Скоро</button>
+          </article>
+          <article class="game-card">
+            <div class="game-thumb shimmer"></div>
+            <h3>Plinko Neo</h3>
+            <p>Расслабляющая физика и удивительные множители.</p>
+            <button class="btn btn-secondary" disabled>Скоро</button>
+          </article>
+          <article class="game-card">
+            <div class="game-thumb shimmer"></div>
+            <h3>Dice Blitz</h3>
+            <p>Мгновенные броски и честный рандом.</p>
+            <button class="btn btn-secondary" disabled>Скоро</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="demo-slot" class="section slot-section">
+      <div class="container">
+        <h2 class="section-title">Демо‑слот Mazero</h2>
+        <div class="slot">
+          <div class="slot-header">
+            <div class="slot-status" id="slot-status">Готов к спину</div>
+            <div class="slot-balance">Баланс (демо): <strong id="demo-balance">1000</strong> кредитов</div>
+          </div>
+          <div class="slot-reels" id="slot-reels" aria-live="polite" aria-label="Результаты барабанов">
+            <div class="reel" data-index="0"><span class="symbol">🍒</span></div>
+            <div class="reel" data-index="1"><span class="symbol">🍋</span></div>
+            <div class="reel" data-index="2"><span class="symbol">⭐</span></div>
+          </div>
+          <div class="slot-controls">
+            <label class="bet">
+              Ставка:
+              <select id="bet-select">
+                <option value="10">10</option>
+                <option value="20">20</option>
+                <option value="50">50</option>
+                <option value="100">100</option>
+              </select>
+            </label>
+            <button class="btn btn-primary btn-glow" id="spin-btn">Спин</button>
+            <button class="btn btn-ghost" id="slot-reset">Сброс</button>
+          </div>
+          <p class="slot-note">Демо‑игра. Нет реальных денег или призов. Играйте ответственно. 18+</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="promos" class="section">
+      <div class="container">
+        <h2 class="section-title">Акции и бонусы</h2>
+        <div class="promos">
+          <article class="promo">
+            <h3>Демо‑бонус: +500</h3>
+            <p>Нажмите «Сброс» в демо‑слоте, чтобы пополнить виртуальный баланс до 1000 кредитов.</p>
+          </article>
+          <article class="promo">
+            <h3>Турниры выходного дня</h3>
+            <p>Еженедельные таблицы лидеров. Испытайте удачу и станьте номером один в демо‑режиме.</p>
+          </article>
+          <article class="promo">
+            <h3>VIP‑уровни</h3>
+            <p>Играть приятно, но ответственное отношение важнее всего. Поддержка 24/7.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="vip" class="section features">
+      <div class="container">
+        <h2 class="section-title">Почему Mazero</h2>
+        <ul class="features-grid">
+          <li>
+            <h4>Скорость</h4>
+            <p>Молниеносные загрузки и плавная анимация.</p>
+          </li>
+          <li>
+            <h4>Честность</h4>
+            <p>Демо‑рандом без скрытых механизмов.</p>
+          </li>
+          <li>
+            <h4>Дизайн</h4>
+            <p>Неон, стекло и аккуратная типографика.</p>
+          </li>
+          <li>
+            <h4>Поддержка</h4>
+            <p>Ответим быстро и по делу, 24/7.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="tournaments" class="section leaderboard">
+      <div class="container">
+        <h2 class="section-title">Турниры (демо)</h2>
+        <ol class="leader-list">
+          <li><span>1</span> NeonFox — 12 450</li>
+          <li><span>2</span> LuckyCat — 11 980</li>
+          <li><span>3</span> PixelAce — 10 230</li>
+          <li><span>4</span> NightOwl — 9 760</li>
+          <li><span>5</span> JetBoy — 9 120</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="support">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="brand compact">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#8A5CF6"/>
+                  <stop offset="100%" stop-color="#35D2E1"/>
+                </linearGradient>
+              </defs>
+              <rect x="3" y="3" width="42" height="42" rx="10" fill="#121527" stroke="url(#g2)" stroke-width="2"/>
+              <path d="M14 32 L14 16 L20 16 L24 22 L28 16 L34 16 L34 32 L29 32 L29 23 L24 29 L19 23 L19 32 Z" fill="url(#g2)"/>
+            </svg>
+          </span>
+          <span class="brand-text">Mazero</span>
+        </div>
+        <p class="disclaimer">18+. Играйте ответственно. Демонстрационный сайт, не принимает ставки и платежи. Нет реальных выигрышей.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="#">Условия</a></li>
+        <li><a href="#">Конфиденциальность</a></li>
+        <li><a href="#support">Поддержка</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <div class="modal" id="auth-modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-dialog" role="document">
+      <button class="modal-close" data-close aria-label="Закрыть">✕</button>
+      <h3 id="auth-title">Вход</h3>
+      <form class="auth-form" id="auth-form">
+        <label>
+          Email
+          <input type="email" placeholder="you@example.com" required />
+        </label>
+        <label>
+          Пароль
+          <input type="password" placeholder="••••••••" required />
+        </label>
+        <button type="submit" class="btn btn-primary btn-glow" id="auth-submit">Продолжить</button>
+        <p class="auth-note">Демо‑форма. Данные никуда не отправляются.</p>
+      </form>
+    </div>
+  </div>
+
+  <script src="./script.js" defer></script>
+</body>
+</html>
